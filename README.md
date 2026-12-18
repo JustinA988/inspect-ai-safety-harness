@@ -1,5 +1,7 @@
 # inspect-ai-safety-harness
 
+> **Independent project, not affiliated with or endorsed by the UK AI Security Institute's Inspect AI framework.** It does not wrap the Inspect AI CLI.
+
 A small harness that records agent turns, scores a transcript for correctness and waste, and drops tool output that does not match the weather schema.
 
 Tool output is parsed with `json.loads` and checked with Pydantic. Unexpected fields are rejected. Nothing in this package executes tool output or rewrites the user prompt. This is a local Python package; it does not wrap the Inspect AI CLI.
